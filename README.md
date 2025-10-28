@@ -3,7 +3,7 @@ CODESYS Projekt zur SPS Nerdarray Episode 21
 
 
 SControlWord_t
-```ST
+```PASCAL
 TYPE SControlWord_t :
 STRUCT
 	Enable 		: BOOL;
@@ -36,7 +36,7 @@ END_TYPE
 
 
 SStatusWord_t
-```ST
+```PASCAL
 TYPE SStatusWord_t :
 STRUCT
 	Enable 		: BOOL;
@@ -67,7 +67,7 @@ END_TYPE
 ```
 
 GlobalConstants
-```ST
+```PASCAL
 VAR_GLOBAL CONSTANT
 	
 	MAX_SET_POINT : REAL := 1600.0;
@@ -79,7 +79,7 @@ END_VAR
 ```
 
 GlobalVariable
-```
+```PASCAL
 VAR_GLOBAL
 
 	SteuerWort : SControlWord_t;
@@ -92,7 +92,7 @@ END_VAR
 ```
 
 PLC_PRG
-```ST
+```PASCAL
 PROGRAM PLC_PRG
 VAR
 	
@@ -113,7 +113,7 @@ END_PROGRAM
 
 
 FB_Inverter
-```ST
+```PASCAL
 FUNCTION_BLOCK FB_Inverter
 VAR_INPUT
 	enable		: BOOL;
